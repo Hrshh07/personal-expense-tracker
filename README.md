@@ -55,3 +55,7 @@ Functional beginner-level Python project. Developed for practical learning and p
 ## Author
 
 Harsh Raj
+
+## Application Preview
+
+![ExpenseFlow Dashboard](screenshots/dashboard.png)
